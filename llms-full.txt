@@ -2,7 +2,7 @@
 
 Find local AI apps for document chat, transcription, dictation, image editing and coding, with setup requirements, source links and practical caveats.
 
-**16 curated entries** · [Browse by task](https://github.com/QuicqDev/awesome-ai-on-your-laptop/blob/main/README.md#browse-by-task) · [Suggest a project](https://github.com/QuicqDev/awesome-ai-on-your-laptop/issues/new?template=suggest-project.yml) · [JSON catalog](https://github.com/QuicqDev/awesome-ai-on-your-laptop/blob/main/catalog.json) · [Agent index](https://github.com/QuicqDev/awesome-ai-on-your-laptop/blob/main/llms.txt)
+**17 curated entries** · [Browse by task](https://github.com/QuicqDev/awesome-ai-on-your-laptop/blob/main/README.md#browse-by-task) · [Suggest a project](https://github.com/QuicqDev/awesome-ai-on-your-laptop/issues/new?template=suggest-project.yml) · [JSON catalog](https://github.com/QuicqDev/awesome-ai-on-your-laptop/blob/main/catalog.json) · [Agent index](https://github.com/QuicqDev/awesome-ai-on-your-laptop/blob/main/llms.txt)
 
 Choose a useful task, compare the setup, then follow the original project. This collection covers desktop apps and a small set of supporting tools for Windows, macOS and Linux. Local execution is configuration-specific; cloud options are called out where relevant.
 
@@ -48,6 +48,7 @@ Hardware requirements depend on model, quantization, context length and workload
 | [Vibe](https://github.com/QuicqDev/awesome-ai-on-your-laptop/blob/main/projects/vibe.md) · [upstream](https://github.com/thewh1teagle/vibe) | Generate transcripts without wiring together a Python pipeline. | Supported desktop build and downloaded model; inspect GPU backend support for your OS. |
 | [OpenWhispr](https://github.com/QuicqDev/awesome-ai-on-your-laptop/blob/main/projects/openwhispr.md) · [upstream](https://github.com/OpenWhispr/openwhispr) | Speak text into the application you are already using. | Windows, macOS or Linux; microphone access and a selected speech model. |
 | [whisper.cpp](https://github.com/QuicqDev/awesome-ai-on-your-laptop/blob/main/projects/whisper-cpp.md) · [upstream](https://github.com/ggml-org/whisper.cpp) | Build an offline transcription command or lightweight voice interface. | A downloaded Whisper model and matching build; CPU-only inference and several GPU backends are available. |
+| [ASR Transcriber](https://github.com/QuicqDev/awesome-ai-on-your-laptop/blob/main/projects/asr-transcriber.md) · [upstream](https://github.com/Yang-YTY123/asr-transcriber) | Convert meeting recordings, interviews or video files into text and SRT subtitles without uploading the audio. | Windows 10/11; NVIDIA GPU recommended (8 GB+ VRAM for the 1.7B model); first run downloads Python, PyTorch and models (~9 GB); ffmpeg is fetched automatically. |
 
 ## Voice generation
 
@@ -537,3 +538,29 @@ Use the upstream documentation for installation and examples. We link to the cre
 ## Improve this entry
 
 Submit a correction or a compatibility report through [the contribution guide](https://github.com/QuicqDev/awesome-ai-on-your-laptop/blob/main/CONTRIBUTING.md). Entry ID: `llama-cpp`.
+
+
+# ASR Transcriber: Convert meeting recordings, interviews or video files into text and SRT subtitles without uploading the audio
+
+Open-source Windows desktop app for offline audio and video transcription with Qwen3-ASR and faster-whisper engines.
+
+[Upstream project](https://github.com/Yang-YTY123/asr-transcriber) · [Back to collection](https://github.com/QuicqDev/awesome-ai-on-your-laptop/blob/main/README.md#transcription-and-dictation)
+
+| Field | Details |
+|---|---|
+| Category | Transcription and dictation |
+| Use case | Convert meeting recordings, interviews or video files into text and SRT subtitles without uploading the audio. |
+| Requirements | Windows 10/11; NVIDIA GPU recommended (8 GB+ VRAM for the 1.7B model); first run downloads Python, PyTorch and models (~9 GB); ffmpeg is fetched automatically. |
+| Caveat | Windows-first; no speaker diarization; files are processed in 30-second chunks; the first run needs a network connection for dependencies and model weights. |
+| Evidence | documentation-reviewed |
+| Documentation reviewed | 2026-12-03 |
+
+## Sources and getting started
+
+[Source 1](https://github.com/Yang-YTY123/asr-transcriber/blob/main/README.md) · [Source 2](https://github.com/Yang-YTY123/asr-transcriber/releases/tag/v0.1.1)
+
+Use the upstream documentation for installation and examples. We link to the creator’s demonstrations rather than presenting their work as our own. Confirm current software and model terms before use.
+
+## Improve this entry
+
+Submit a correction or a compatibility report through [the contribution guide](https://github.com/QuicqDev/awesome-ai-on-your-laptop/blob/main/CONTRIBUTING.md). Entry ID: `asr-transcriber`.
