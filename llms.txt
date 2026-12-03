@@ -28,3 +28,4 @@ A documentation-reviewed collection maintained by QuicqDev. Follow source links 
 - [Aider](https://raw.githubusercontent.com/QuicqDev/awesome-ai-on-your-laptop/main/projects/aider.md): Ask an assistant to edit a version-controlled codebase. Evidence: documentation-reviewed.
 - [Ollama](https://raw.githubusercontent.com/QuicqDev/awesome-ai-on-your-laptop/main/projects/ollama.md): Serve a local model to a chat UI or Python application. Evidence: documentation-reviewed.
 - [llama.cpp](https://raw.githubusercontent.com/QuicqDev/awesome-ai-on-your-laptop/main/projects/llama-cpp.md): Control a local model server and its inference settings directly. Evidence: documentation-reviewed.
+- [ASR Transcriber](https://raw.githubusercontent.com/QuicqDev/awesome-ai-on-your-laptop/main/projects/asr-transcriber.md): Convert meeting recordings, interviews or video files into text and SRT subtitles without uploading the audio. Evidence: documentation-reviewed.

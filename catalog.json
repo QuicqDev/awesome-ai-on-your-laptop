@@ -289,6 +289,22 @@
       ],
       "reviewed_on": "2026-09-12",
       "verification": "documentation-reviewed"
+    },
+    {
+      "id": "asr-transcriber",
+      "name": "ASR Transcriber",
+      "url": "https://github.com/Yang-YTY123/asr-transcriber",
+      "category": "Transcription and dictation",
+      "summary": "Open-source Windows desktop app for offline audio and video transcription with Qwen3-ASR and faster-whisper engines.",
+      "use_case": "Convert meeting recordings, interviews or video files into text and SRT subtitles without uploading the audio.",
+      "requirements": "Windows 10/11; NVIDIA GPU recommended (8 GB+ VRAM for the 1.7B model); first run downloads Python, PyTorch and models (~9 GB); ffmpeg is fetched automatically.",
+      "caveat": "Windows-first; no speaker diarization; files are processed in 30-second chunks; the first run needs a network connection for dependencies and model weights.",
+      "source_urls": [
+        "https://github.com/Yang-YTY123/asr-transcriber/blob/main/README.md",
+        "https://github.com/Yang-YTY123/asr-transcriber/releases/tag/v0.1.1"
+      ],
+      "reviewed_on": "2026-12-03",
+      "verification": "documentation-reviewed"
     }
   ],
   "related": [
