@@ -141,6 +141,23 @@
       "verification": "documentation-reviewed"
     },
     {
+      "id": "dictaflow",
+      "name": "DictaFlow",
+      "url": "https://dictaflow.io/",
+      "category": "Transcription and dictation",
+      "summary": "Hold-to-talk dictation with optional local transcription on supported devices.",
+      "use_case": "Dictate into a focused app; Windows Typing Mode can enter text as keystrokes in remote sessions.",
+      "requirements": "On desktop, install the Mac or Windows app, sign in, and allow microphone access. Local Offline requires Pro and a one-time model download.",
+      "caveat": "Offline transcription does not cover cloud AI cleanup. The free tier uses cloud transcription.",
+      "source_urls": [
+        "https://dictaflow.io/getting-started.html",
+        "https://dictaflow.io/offline-dictation-windows.html",
+        "https://dictaflow.io/offline-dictation-mac.html"
+      ],
+      "reviewed_on": "2026-12-10",
+      "verification": "documentation-reviewed"
+    },
+    {
       "id": "openwhispr",
       "name": "OpenWhispr",
       "url": "https://github.com/OpenWhispr/openwhispr",
