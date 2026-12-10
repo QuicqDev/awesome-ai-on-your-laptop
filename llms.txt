@@ -18,6 +18,7 @@ A documentation-reviewed collection maintained by QuicqDev. Follow source links 
 - [Khoj](https://raw.githubusercontent.com/QuicqDev/awesome-ai-on-your-laptop/main/projects/khoj.md): Connect personal notes to a conversational assistant. Evidence: documentation-reviewed.
 - [Buzz](https://raw.githubusercontent.com/QuicqDev/awesome-ai-on-your-laptop/main/projects/buzz.md): Turn recordings into searchable text and subtitle files. Evidence: documentation-reviewed.
 - [Vibe](https://raw.githubusercontent.com/QuicqDev/awesome-ai-on-your-laptop/main/projects/vibe.md): Generate transcripts without wiring together a Python pipeline. Evidence: documentation-reviewed.
+- [DictaFlow](https://raw.githubusercontent.com/QuicqDev/awesome-ai-on-your-laptop/main/projects/dictaflow.md): Dictate into a focused app; Windows Typing Mode can enter text as keystrokes in remote sessions. Evidence: documentation-reviewed.
 - [OpenWhispr](https://raw.githubusercontent.com/QuicqDev/awesome-ai-on-your-laptop/main/projects/openwhispr.md): Speak text into the application you are already using. Evidence: documentation-reviewed.
 - [whisper.cpp](https://raw.githubusercontent.com/QuicqDev/awesome-ai-on-your-laptop/main/projects/whisper-cpp.md): Build an offline transcription command or lightweight voice interface. Evidence: documentation-reviewed.
 - [Piper](https://raw.githubusercontent.com/QuicqDev/awesome-ai-on-your-laptop/main/projects/piper.md): Generate spoken narration from text using a local voice. Evidence: documentation-reviewed.

@@ -2,7 +2,7 @@
 
 Find local AI apps for document chat, transcription, dictation, image editing and coding, with setup requirements, source links and practical caveats.
 
-**16 curated entries** · [Browse by task](#browse-by-task) · [Suggest a project](https://github.com/QuicqDev/awesome-ai-on-your-laptop/issues/new?template=suggest-project.yml) · [JSON catalog](catalog.json) · [Agent index](llms.txt)
+**17 curated entries** · [Browse by task](#browse-by-task) · [Suggest a project](https://github.com/QuicqDev/awesome-ai-on-your-laptop/issues/new?template=suggest-project.yml) · [JSON catalog](catalog.json) · [Agent index](llms.txt)
 
 Choose a useful task, compare the setup, then follow the original project. This collection covers desktop apps and a small set of supporting tools for Windows, macOS and Linux. Local execution is configuration-specific; cloud options are called out where relevant.
 
@@ -46,6 +46,7 @@ Hardware requirements depend on model, quantization, context length and workload
 |---|---|---|
 | [Buzz](projects/buzz.md) · [upstream](https://github.com/chidiwilliams/buzz) | Turn recordings into searchable text and subtitle files. | Windows, macOS or Linux; download a speech model. CPU and acceleration options vary by backend. |
 | [Vibe](projects/vibe.md) · [upstream](https://github.com/thewh1teagle/vibe) | Generate transcripts without wiring together a Python pipeline. | Supported desktop build and downloaded model; inspect GPU backend support for your OS. |
+| [DictaFlow](projects/dictaflow.md) · [upstream](https://dictaflow.io/) | Dictate into a focused app; Windows Typing Mode can enter text as keystrokes in remote sessions. | On desktop, install the Mac or Windows app, sign in, and allow microphone access. Local Offline requires Pro and a one-time model download. |
 | [OpenWhispr](projects/openwhispr.md) · [upstream](https://github.com/OpenWhispr/openwhispr) | Speak text into the application you are already using. | Windows, macOS or Linux; microphone access and a selected speech model. |
 | [whisper.cpp](projects/whisper-cpp.md) · [upstream](https://github.com/ggml-org/whisper.cpp) | Build an offline transcription command or lightweight voice interface. | A downloaded Whisper model and matching build; CPU-only inference and several GPU backends are available. |
 
